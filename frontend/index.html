@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HungerScope Dashboard</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body { margin: 0; font-family: Arial, sans-serif; }
+        #map { height: 90vh; width: 100%; }
+        #controls { padding: 10px; background: #f8f8f8; }
+        select, button { padding: 5px; margin-right: 10px; }
+    </style>
+</head>
+<body>
+    <div id="controls">
+        <label for="city">Select City:</label>
+        <select id="city">
+            <option value="KOLKATA">Kolkata</option>
+            <option value="DELHI">Delhi</option>
+            <option value="MUMBAI">Mumbai</option>
+            <option value="BANGALORE">Bangalore</option>
+        </select>
+        <button id="loadData">Load Hunger Data</button>
+    </div>
+    <div id="map"></div>
+
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
