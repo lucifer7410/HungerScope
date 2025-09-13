@@ -1,6 +1,6 @@
 const map = L.map('map').setView([22.5726, 88.3639], 12); // Default Kolkata
 
-// OpenStreetMap tiles
+// OpenStreetMap
 L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
     maxZoom: 19
 }).addTo(map);

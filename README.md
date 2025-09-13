@@ -1,4 +1,4 @@
-# HungerScope 🚀
+# HungerScope
 
 **HungerScope** is an AI-powered platform to predict hunger hotspots and locate nearby food banks in real-time.  
 It helps NGOs, volunteers, and local authorities deliver food efficiently to areas with the highest need.
